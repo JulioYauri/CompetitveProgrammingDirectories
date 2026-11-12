@@ -140,7 +140,6 @@ void solve() {
                     cur[i] = '0'; 
                 }
             }
-            // cerr << " min, max after: " << cur_min << " " << cur_max << "\n"; 
             if(ans.empty() || ans > cur) { 
                 ans = cur; 
             }
